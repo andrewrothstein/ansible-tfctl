@@ -1,9 +1,9 @@
 #!/usr/bin/env sh
 set -e
 DIR=~/Downloads
-MIRROR=https://github.com/weaveworks/tf-controller/releases/download
+MIRROR=https://github.com/flux-iac/tofu-controller/releases/download
 
-# https://github.com/weaveworks/tf-controller/releases/download/v0.13.1/tfctl_Linux_amd64.tar.gz
+# https://github.com/flux-iac/tofu-controller/releases/download/v0.13.1/tfctl_Linux_amd64.tar.gz
 
 dl() {
     local ver=$1
@@ -20,9 +20,9 @@ dl() {
 
 dl_ver() {
     local ver=$1
-    # https://github.com/weaveworks/tf-controller/releases/download/v0.13.1/tf-controller_0.13.1_checksums.txt
-    local url="$MIRROR/v$ver/tf-controller_${ver}_checksums.txt"
-    local lchecksums="$DIR/tf-controller_${ver}_checksums.txt"
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.13.1/tofu-controller_0.13.1_checksums.txt
+    local url="$MIRROR/v$ver/tofu-controller_${ver}_checksums.txt"
+    local lchecksums="$DIR/tofu-controller_${ver}_checksums.txt"
     if [ ! -e $lchecksums ];
     then
         curl -sSLf -o $lchecksums $url
@@ -39,4 +39,4 @@ dl_ver() {
     dl $ver $app $lchecksums Linux armv7
 }
 
-dl_ver ${1:-0.13.1}
+dl_ver ${1:-0.17.0}

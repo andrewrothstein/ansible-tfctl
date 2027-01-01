@@ -1,7 +1,7 @@
 ---
 # defaults file for tfctl
-tfctl_ver: 0.13.1
-tfctl_mirror: https://github.com/weaveworks/tf-controller/releases/download
+tfctl_ver: 0.17.0
+tfctl_mirror: https://github.com/flux-iac/tofu-controller/releases/download
 tfctl_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -24,3 +24,107 @@ tfctl_checksums:
     Linux_armv6: sha256:c05cb37133a9afa42e7295d0a4e5b8589ec1d8532e211738649d4ffc33a39001
     # https://github.com/weaveworks/tf-controller/releases/download/v0.13.1/tfctl_Linux_armv7.tar.gz
     Linux_armv7: sha256:349a91c5a15da685e7eefa28fd3ea5982aa426bbd48d9378e81e16a1fedeab19
+  '0.16.0':
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.0/tfctl_Darwin_amd64.tar.gz
+    Darwin_amd64: sha256:c4040c6c697b8f8d101aa10d87bdfc3ee6cf8b2b4f5216aed1da7fddb3827621
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.0/tfctl_Darwin_arm64.tar.gz
+    Darwin_arm64: sha256:ce15eff83283842b9ebe2392942eb1b57c51c85d922f5260e86abad3759facd3
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.0/tfctl_Linux_amd64.tar.gz
+    Linux_amd64: sha256:bc2351a53e8c28d410283595a38520b512f70a38df759ed0fedacb69a58a133e
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.0/tfctl_Linux_arm64.tar.gz
+    Linux_arm64: sha256:bc7a59aaac46d1380f07acc90557dce396fdd5dcebe8abaa8177a182d2d6f749
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.0/tfctl_Linux_armv6.tar.gz
+    Linux_armv6: sha256:79ea9b79540b5b5c44ab934fe463fe174144e845dd9055b2f6b396d4bf4348df
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.0/tfctl_Linux_armv7.tar.gz
+    Linux_armv7: sha256:df8b67cfcc673941697ad2a4383b7959ceb59aa4eef6a43fd4fd3f102eae8438
+  '0.16.1':
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.1/tfctl_Darwin_amd64.tar.gz
+    Darwin_amd64: sha256:fd14d0afbd78b10201b99832ec12cb3f4839fa3c3c28015ee77abfbe4838d600
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.1/tfctl_Darwin_arm64.tar.gz
+    Darwin_arm64: sha256:6eb6b1a396bc5158018d84ffd3dd6233d558c070715de7feb50eabd5e488cb9a
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.1/tfctl_Linux_amd64.tar.gz
+    Linux_amd64: sha256:68753f30c14df4d2044868992449c4779a0dd359db36c4f46182740c0f573004
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.1/tfctl_Linux_arm64.tar.gz
+    Linux_arm64: sha256:bf897f7f8c756c72a50115496aa144b17dc00488e0fc9ece5ecb7703813e039d
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.1/tfctl_Linux_armv6.tar.gz
+    Linux_armv6: sha256:29195d43abba3c608cadb6332fd847ccb4f3f95a3dd75332ce9eb9503b4d7717
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.1/tfctl_Linux_armv7.tar.gz
+    Linux_armv7: sha256:91ea3ab334661dacc331ece454dad29c1352d88bd3e2ff474db5b712d588ebe2
+  '0.16.2':
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.2/tfctl_Darwin_amd64.tar.gz
+    Darwin_amd64: sha256:5fdec26cc20572c60dc72af96025b1faffd89e6ac8b37adeee298920808abe21
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.2/tfctl_Darwin_arm64.tar.gz
+    Darwin_arm64: sha256:c28d30cdc43cf22985caf15353cbbed407cae7781ce38fe2a56d5384da74aae2
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.2/tfctl_Linux_amd64.tar.gz
+    Linux_amd64: sha256:0550a499d046b7384a395f84249cdde1580bbf2792a0fb15b2ce9b0f4addc5f8
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.2/tfctl_Linux_arm64.tar.gz
+    Linux_arm64: sha256:725994e0ff6488248de1babdc4fbe1e6443a7b544dbf82062d3d8f57ac44dadf
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.2/tfctl_Linux_armv6.tar.gz
+    Linux_armv6: sha256:c3cc0ff0d1e409dba1b43ef701e4fdfac5385f8dc20d2e159c39989f3f252c7a
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.2/tfctl_Linux_armv7.tar.gz
+    Linux_armv7: sha256:914d8173e4d8f23c6299d0adc34c6d66142eac05181e2f8b480857ff4a48c357
+  '0.16.3':
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.3/tfctl_Darwin_amd64.tar.gz
+    Darwin_amd64: sha256:a4fe51f657619798c7b09544251ca7ec22afbc61bda28bde4b248b1853347ef7
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.3/tfctl_Darwin_arm64.tar.gz
+    Darwin_arm64: sha256:3427ef8abfc4650afaa1d60be457526cef5bb133aa960c1f75e8cc267fd805c8
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.3/tfctl_Linux_amd64.tar.gz
+    Linux_amd64: sha256:ed8f139c0f06d7661385d97af619846cbbd983538c8e3d70bed226e568b14b03
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.3/tfctl_Linux_arm64.tar.gz
+    Linux_arm64: sha256:1e8b36c6aafbfaaf8c789884328947f3d17ca999c614ccabb4cc0a647d1c94a8
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.3/tfctl_Linux_armv6.tar.gz
+    Linux_armv6: sha256:2a2dfb030a494364bb5aa92f7fa2673363968a68f4a7d83cca6a4623cbef3f82
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.3/tfctl_Linux_armv7.tar.gz
+    Linux_armv7: sha256:8f710aa68490005daad278c759e48c8627dbb9e379f03a3da53f1bf635fd0122
+  '0.16.4':
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.4/tfctl_Darwin_amd64.tar.gz
+    Darwin_amd64: sha256:55158ea21ae616cf293f415a6cd81b09e1f7ee5a9fb298a1207dbcd53c198faa
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.4/tfctl_Darwin_arm64.tar.gz
+    Darwin_arm64: sha256:e6b3002d055189c1cfc65d6662a28ac1fa977a7d45b04a99e64e4c184ecf0a66
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.4/tfctl_Linux_amd64.tar.gz
+    Linux_amd64: sha256:e4a2c7d8cec940d105aaf0122faf459c417a9e5eaf13eb266535aa0339e4c020
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.4/tfctl_Linux_arm64.tar.gz
+    Linux_arm64: sha256:6992986cae09fa5be6469d3fddccd72c840c77fb6abe2375c768694945e8f21a
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.4/tfctl_Linux_armv6.tar.gz
+    Linux_armv6: sha256:8819a8a51f387b8ff29be0fa98516c374f95d7cce30a466fd6124b7a13f2b69f
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.4/tfctl_Linux_armv7.tar.gz
+    Linux_armv7: sha256:06a34278dc8dab532d3435c8162d08517f4e8d415a05fab273918a0f2a0d1753
+  '0.16.5':
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.5/tfctl_Darwin_amd64.tar.gz
+    Darwin_amd64: sha256:9e126e7bf0133dec89795274f063649917efbc532ee724b5e85c235b56c27372
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.5/tfctl_Darwin_arm64.tar.gz
+    Darwin_arm64: sha256:1b59a6f5723081ea5d2eac580845b80b9f23f7a7ef13b74858620ae6fccdef41
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.5/tfctl_Linux_amd64.tar.gz
+    Linux_amd64: sha256:c999599bb2e5f9fe1bb8da470ffe4020d0f669c973a3e935e1d80200cb893238
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.5/tfctl_Linux_arm64.tar.gz
+    Linux_arm64: sha256:da1c65090afc212daa3b425185fe21bc27f76e8c4c76f92292f120197fee3a72
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.5/tfctl_Linux_armv6.tar.gz
+    Linux_armv6: sha256:af258e0dd319f3db41b9961fcf6e63a13f063047b743e316078c68acee627ae9
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.5/tfctl_Linux_armv7.tar.gz
+    Linux_armv7: sha256:b92729e2f5a865b43ef4dbcd91b0af3acd0bee16f5f1bddf1f2b22a85c2fae0a
+  '0.16.6':
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.6/tfctl_Darwin_amd64.tar.gz
+    Darwin_amd64: sha256:b51431c6d948c0275b7ac759223a5c9cfb09d878a9c3b7ba8f43b1ec68711f48
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.6/tfctl_Darwin_arm64.tar.gz
+    Darwin_arm64: sha256:af1e85d66168c1b06f28e8be258839ee195b2127ff0db65bb83664122a2f92b1
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.6/tfctl_Linux_amd64.tar.gz
+    Linux_amd64: sha256:4c0897e1cc87e37a27d704196b6f0b8f4aafa0063bd8056a16afb99f3405ed04
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.6/tfctl_Linux_arm64.tar.gz
+    Linux_arm64: sha256:618ec03f8d829ad217e632ca98e7118a8812a63b1fcf7d28c464dacc3fae41f1
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.6/tfctl_Linux_armv6.tar.gz
+    Linux_armv6: sha256:9a5757314d55298eff819036742d6242c921862d148e0a831f3f640d2932e231
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.16.6/tfctl_Linux_armv7.tar.gz
+    Linux_armv7: sha256:0efd6a36fe929431297750c1a9c12ec3ddbbd6855bacb619460c4616e111f657
+  '0.17.0':
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.17.0/tfctl_Darwin_amd64.tar.gz
+    Darwin_amd64: sha256:b5867a3716d5ba8135eae324a45b1e600c445b8387bab0f10efed4889829adb0
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.17.0/tfctl_Darwin_arm64.tar.gz
+    Darwin_arm64: sha256:0bfaed3c82e2c87e1bb6b9d311dd47b6c418bd6ce597eb2a583bceef683781aa
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.17.0/tfctl_Linux_amd64.tar.gz
+    Linux_amd64: sha256:3cc803e62607de70565d1cd79e81254bfdf7d0f9a2594b86271799ffb72dc1c2
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.17.0/tfctl_Linux_arm64.tar.gz
+    Linux_arm64: sha256:52030f58c0c051c388b8da3c4ba6d890a25bc6df9a9fe980203bcb9b09d58055
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.17.0/tfctl_Linux_armv6.tar.gz
+    Linux_armv6: sha256:40b80efb9ebebb1b70d9884cb35c9cbb45f75ce991ebfffa61a243730d94f8a6
+    # https://github.com/flux-iac/tofu-controller/releases/download/v0.17.0/tfctl_Linux_armv7.tar.gz
+    Linux_armv7: sha256:4b8508762ee2872cafe896b9a7a7f4ff89540d7e7fcb51339c526bc780146d1e
