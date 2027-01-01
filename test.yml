@@ -3,3 +3,11 @@
   hosts: all
   roles:
     - role: '{{ playbook_dir }}'
+  tasks:
+    - name: Executing 'tfctl version'
+      ansible.builtin.command: /usr/local/bin/tfctl version
+      changed_when: false
+      register: tfctl_test_output
+    - name: Output from 'tfctl version'
+      ansible.builtin.debug:
+        msg: '{{ tfctl_test_output.stdout }}'

@@ -1,7 +1,7 @@
 ---
 # vars file for tfctl
-tfctl_os: '{{ ansible_system }}'
-tfctl_arch: '{{ tfctl_arch_map[ansible_architecture] }}'
+tfctl_os: '{{ ansible_facts["system"] }}'
+tfctl_arch: '{{ tfctl_arch_map[ansible_facts["architecture"]] }}'
 tfctl_platform: '{{ tfctl_os }}_{{ tfctl_arch }}'
 tfctl_archive: tfctl_{{ tfctl_platform }}.{{ tfctl_archive_type | default("tar.gz") }}
 tfctl_tmp_archive: '{{ tfctl_tmp_dir | default("/tmp") }}/{{ tfctl_archive }}'
